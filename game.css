@@ -1,0 +1,30 @@
+:root{--gold:#ffcc77;--left:max(16px,env(safe-area-inset-left));--right:max(16px,env(safe-area-inset-right));--bottom:max(12px,env(safe-area-inset-bottom));color-scheme:dark;font:16px system-ui,sans-serif;background:#10182b;color:white}
+body{margin:0}
+main,canvas,#intro,#rotate{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
+#intro,#rotate{background:linear-gradient(90deg,#080d20ed,transparent 83%),url(cover.jpg) center/cover;display:flex;align-items:center}
+#intro>div{margin-left:max(7vw,var(--left))}
+span{color:var(--gold);letter-spacing:.22em;font-size:13px;text-transform:uppercase;font-weight:700}
+h1{font:700 clamp(40px,15vh,88px)/1.12 serif;margin:10px 0;letter-spacing:.05em}
+p{line-height:1.6;margin:12px 0 20px}
+button{font:inherit;font-weight:600;min-width:46px;min-height:46px;border-radius:28px;color:white;background:#0d1d32ae;border:1px solid #ffffff80;touch-action:none}
+button:focus-visible{outline:3px solid white;outline-offset:2px}
+#start,dialog button,.primary{background:var(--gold);color:#18182c;border:none}
+#start,dialog button{width:144px}
+output{display:block;color:var(--gold);font-weight:600}
+#pad,canvas{touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+#pad>*{position:absolute}
+#help,#view{top:max(10px,env(safe-area-inset-top))}
+#help{right:calc(var(--right) + 72px)}
+#view{right:var(--right);width:64px}
+#stick{left:var(--left);bottom:var(--bottom);width:clamp(90px,26vh,136px);aspect-ratio:1;background:#17253a66;border:1px solid #ffffff90;border-radius:50%;display:grid;place-items:center}
+i{border:2px solid #fff9;width:42%;aspect-ratio:1;border-radius:50%;background:#fff5;pointer-events:none}
+#actions{bottom:var(--bottom);right:var(--right);display:grid;grid-template-columns:repeat(2,clamp(52px,8vw,78px));gap:6px}
+#actions button{padding:0}
+button:active,button.down{background:white;color:#142742}
+dialog{background:#101c31fa;border:1px solid #fff5;border-radius:18px;max-width:min(78vw,440px);padding:20px}
+dialog::backdrop{background:#080f1eb3}
+h2{margin:0}
+#rotate,[hidden]{display:none!important}
+@media(orientation:portrait){#rotate{display:flex!important;justify-content:center;font-size:22px;background-position:65% center;text-shadow:0 2px 6px #000}#intro>div{visibility:hidden}}
+@media(max-height:330px){h1{font-size:38px}p{margin:6px 0 10px}}
+small{display:block;font:12px/1.1 system-ui;pointer-events:none}

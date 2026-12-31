@@ -1,0 +1,376 @@
+A3/Resources/WebXR-Input-Profiles-LICENSE.txt
+MIT License
+
+Copyright (c) 2019 Amazon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is furnished
+to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including the next
+paragraph) shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS
+OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+A3/Resources/Lucide-LICENSE.txt
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2022 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2022.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+
+A3/Resources/A3Audio/CREDITS.txt
+A3Audio sound effects
+The 35 sound effects were exported for Unity as 44.1 kHz Ogg Vorbis files.
+
+Music credits
+Music by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au
+- music_menu.ogg / Electric Dreams
+  https://www.scottbuckley.com.au/library/electric-dreams/
+- music_cruise.ogg / Meanwhile
+  https://www.scottbuckley.com.au/library/meanwhile/
+- music_resume.ogg / Tears in Rain
+  https://www.scottbuckley.com.au/library/tears-in-rain/
+- music_end.ogg / Aphelion
+  https://www.scottbuckley.com.au/library/aphelion/
+
+Taohua by PeriTune – released under CC-BY 4.0. peritune.com
+- music_briefing.ogg / Taohua
+  https://peritune.com/blog/2021/03/03/taohua/
+
+Edited for length, volume, fades and looping.
+https://creativecommons.org/licenses/by/4.0/
+
+Sound effects credits for earlier versions only
+The field recordings and Foley clips below are licensed under CC0 1.0.
+Converted/trimmed to Ogg Vorbis (44.1 kHz) for Unity Resources/A3Audio.
+
+- slide_open.ogg (1.35s) / slide_close.ogg (1.35s)
+  Original Title: autoslidingdoors.aiff
+  Author: klangfabrik
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/klangfabrik/sounds/128650/
+  Notes: A real sliding door recording was split into opening and closing clips, each timed to 1.35 seconds.
+
+- dispenser.ogg (9.035s)
+  Original Title: Fridge hum 2
+  Author: FOSSarts
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/FOSSarts/sounds/740089/
+  Notes: A filtered refrigerator hum was looped to simulate the staff room water cooler.
+
+- air_curtain.ogg (10.0s)
+  Notes: Airflow and a low fan hum were synthesized as a 10-second loop for the air curtain.
+
+- button.ogg (0.65s)
+  Original Title: Push Toggle Switch 3
+  Author: cookies+policy
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/cookies+policy/sounds/556632/
+  Notes: Real mechanical latching toggle switch recording; trimmed to single crisp click (0.18s-0.83s).
+
+- deny.ogg (0.15s)
+  The new deny.ogg asset is a 0.15 s synthesized descending two-note electronic tone for disabled buttons. The following credit applies only to the former recording.
+  Original Title: door_buzzzzer.aif
+  Author: scarfield
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/scarfield/sounds/52004/
+  Notes: Real outdoor door buzzer recorded with Zoom H4 + Sennheiser shotgun mic; sliced single buzzer burst (4.50s-5.12s).
+
+- warning.ogg (1.65s)
+  Original Title: Fire Alarm Panel Repeated Beeps
+  Author: loganzsound
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/loganzsound/sounds/874698/
+  Notes: Real fire alarm control panel recording; sliced first two alert beeps (0.00s-1.65s).
+
+- beep.ogg (0.25s)
+  Original Title: Store Scanner Beep
+  Author: zerolagtime
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/zerolagtime/sounds/144418/
+  Notes: Real store scanner beep derived from bsumusictech BEEP.wav; trimmed trailing silence (0.00s-0.25s).
+
+- gate.ogg (1.55s)
+  Original Title: 4 Turnstile turning.wav
+  Author: 15FPanska_Hecl_Filip
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/15FPanska_Hecl_Filip/sounds/461152/
+  Notes: Real mechanical turnstile turning recording; trimmed to single turnstile cycle (1.70s-3.25s).
+
+- door_open.ogg (3.5s)
+  Original Title: Train Door Opening
+  Author: iamaviolin
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/iamaviolin/sounds/439499/
+  Notes: Real S-Bahn train sliding door opening recorded in Berlin with Zoom H4N (0.00s-3.50s).
+
+- door_close.ogg (3.85s)
+  Original Title: Metro_Door-96k.wav
+  Author: ahill86
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/ahill86/sounds/207135/
+  Notes: Real metro doors beeping before closing; sliced closing beep and door shut segment (9.50s-13.35s).
+
+- docked.ogg (1.05s)
+  Original Title: Boston T Subway Ding
+  Author: itinerantmonk108
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/itinerantmonk108/sounds/742839/
+  Notes: Real Boston T subway arrival chime recorded on iPhone 12 (0.00s-1.05s).
+
+- depart_bell.ogg (2.6s)
+  Original Title: Bell Macerata railway station (Italy)
+  Author: tullio
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/tullio/sounds/833706/
+  Notes: Real railway station platform bell recorded at Macerata station; sliced 2.6s bell ring (0.00s-2.60s).
+
+- shutter.ogg (0.22s)
+  Original Title: pentax me - shutter 02.wav
+  Author: Anthousai
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/Anthousai/sounds/337231/
+  Notes: Real Pentax ME 35mm SLR mechanical camera shutter release; trimmed trailing silence (0.00s-0.22s).
+
+- drop.ogg (0.65s)
+  Original Title: Luggage Drop 2.wav
+  Author: stephenbist
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/stephenbist/sounds/434782/
+  Notes: Real Foley recording of dropping a full luggage bag; trimmed trailing silence (0.00s-0.65s).
+
+- power_down.ogg (1.12s)
+  Original Title: machine industrial metal shaper2 roomy and turn off.flac
+  Author: kyles
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/kyles/sounds/453310/
+  Notes: The final 1.12 seconds of the 4.30-second industrial shutdown clip were used.
+
+- power_up.ogg (4.2s)
+  Original Title: Motor starting up slowly
+  Author: Mxsmanic
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/Mxsmanic/sounds/139663/
+  Notes: Real electric motor starting up; sliced switch-on and spin-up segment (0.00s-4.20s).
+
+- radio_report.ogg (1.4s)
+  Original Title: Walkie_Talkie_Static.aif
+  Author: crcavol
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/crcavol/sounds/154654/
+  Notes: Real walkie-talkie transmission static burst; sliced primary burst (2.00s-3.40s).
+
+- radio_resume.ogg (0.43s)
+  Original Title: Walkie-talkie end of transmission
+  Author: LukaCafuka
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/LukaCafuka/sounds/760245/
+  Notes: Real ELBEX GT 410 walkie-talkie release squelch recorded with Zoom H1n (0.00s-0.43s).
+
+- radio_ready.ogg (0.7s)
+  Original Title: Walkie Talkie radio static
+  Author: SEF7
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/SEF7/sounds/701330/
+  Notes: Real Cobra walkie-talkie transmission static recorded with Zoom H4n; sliced burst (2.95s-3.65s) +20dB gain.
+
+- hum_loop.ogg (20.0s)
+  Original Title: TRANSPORT_CABLE_CAR_COCHABAMBA.wav
+  Author: keng-wai-chane-chick-te
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/keng-wai-chane-chick-te/sounds/556269/
+  Notes: Real cable car ride field recording with Olympus LS100; steady segment (52.00s-74.00s), 2s crossfade seamless 20s loop, +10dB.
+
+- station_ambience.ogg (20.0s)
+  Original Title: Waiting room in Guilin North railway station
+  Author: lastraindrop
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/lastraindrop/sounds/713441/
+  Notes: Real waiting room crowd ambience at Guilin North railway station recorded with Zoom H1n; segment (16.00s-38.00s), 2s crossfade seamless 20s loop.
+
+- river_ambience.ogg (20.0s)
+  Original Title: JJMFX Underneath Sydney harbour bridge (boat horn, train overhead, industrial, light breeze).WAV
+  Author: snapant
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/snapant/sounds/266339/
+  Notes: Real harbor/river field recording with distant boat horn and breeze; segment (0.00s-22.00s), 2s crossfade seamless 20s loop.
+
+Kenney's Impact Sounds (CC0 1.0), six edited cues for footsteps, a staff card, bag, radio and rail.
+https://kenney.nl/assets/impact-sounds
+https://cc0-sounds.exi.software/download/kenney_impactsounds/
+step_left.ogg / footstep_concrete_000
+step_right.ogg / footstep_concrete_002
+pick_card.ogg / impactGeneric_light_000
+pick_fabric.ogg / footstep_carpet_001
+pick_rail.ogg / impactMetal_light_002
+pick_radio.ogg / impactSoft_medium_001
+
+https://creativecommons.org/publicdomain/zero/1.0/
+
+- crowd_gasp.ogg (0.83s)
+  Original Title: gasps small crowd.wav
+  Author: dreamstobecome
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://freesound.org/people/dreamstobecome/sounds/439258/
+  https://slapalert.com/sounds/gasp
+
+- startled_cry.ogg (0.83s)
+  Original Title: Female high-pitched scream SFX
+  Author: WuxiaScrub
+  License: CC0 1.0 Universal (Public Domain)
+  Source: https://opengameart.org/content/female-high-pitched-scream-sfx
+
+
+A3/Scripts/XRI/LICENSE.md
+XR Interaction Toolkit copyright © 2026 Unity Technologies
+
+Licensed under the Unity Companion License for Unity-dependent projects (see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License)).
+
+Unless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.
+
+
+A3/Shaders/LiquidGlassEasy-LICENSE.txt
+MIT License
+
+Copyright (c) 2025 Ahmed Gamil
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+PracticeCharacter/UnitySample/LICENSE.md
+Timeline copyright © 2023 Unity Technologies
+
+Licensed under the Unity Companion License for Unity-dependent projects--see [Unity Companion License](http://www.unity3d.com/legal/licenses/Unity_Companion_License).
+
+Unless expressly provided otherwise, the Software under this license is made available strictly on an “AS IS” BASIS WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. Please review the license for details on these and other terms and conditions.
+
+
+PlanarReflections/LICENSE.txt
+MIT License
+
+Copyright (c) 2022 Rafael Bordoni
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+StreamingAssets/FXAA-LICENSE.txt
+//----------------------------------------------------------------------------------
+// File:        es3-kepler\FXAA/FXAA3_11.h
+// SDK Version: v3.00
+// Email:       gameworks@nvidia.com
+// Site:        http://developer.nvidia.com/
+//
+// Copyright (c) 2014-2015, NVIDIA CORPORATION. All rights reserved.
+//
+// Redistribution and use in source and binary forms, with or without
+// modification, are permitted provided that the following conditions
+// are met:
+//  * Redistributions of source code must retain the above copyright
+//    notice, this list of conditions and the following disclaimer.
+//  * Redistributions in binary form must reproduce the above copyright
+//    notice, this list of conditions and the following disclaimer in the
+//    documentation and/or other materials provided with the distribution.
+//  * Neither the name of NVIDIA CORPORATION nor the names of its
+//    contributors may be used to endorse or promote products derived
+//    from this software without specific prior written permission.
+//
+// THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS ``AS IS'' AND ANY
+// EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+// IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+// PURPOSE ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR
+// CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+// EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+// PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+// PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY
+// OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+// (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+// OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+//
+//----------------------------------------------------------------------------------
+
+                    NVIDIA FXAA 3.11 by TIMOTHY LOTTES
+
+
+Watercraft/LICENSE.txt
+	
+
+	Watercraft Kit (2.1)
+
+	Created/distributed by Kenney (www.kenney.nl)
+	Creation date: 19-04-2024 11:37
+	
+			------------------------------
+
+	License: (Creative Commons Zero, CC0)
+	http://creativecommons.org/publicdomain/zero/1.0/
+
+	You can use this content for personal, educational, and commercial purposes.
+
+	Support by crediting 'Kenney' or 'www.kenney.nl' (this is not a requirement)
+
+			------------------------------
+
+	• Website : www.kenney.nl
+	• Donate  : www.kenney.nl/donate
+
+	• Patreon : patreon.com/kenney
+	
+	Follow on social media for updates:
+
+	• Twitter:   twitter.com/KenneyNL
+	• Instagram: instagram.com/kenney_nl
+	• Mastodon:  mastodon.gamedev.place/@kenney

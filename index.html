@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="author" content="Liu Zhenyu">
+<title>长江之上 · Above the Yangtze</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="game.css">
+<body>
+<main>
+<canvas id="game" width="960" height="540" aria-label="长江之上"></canvas>
+<section id="intro">
+<div><span lang="en">Above the Yangtze</span><h1>长江之上</h1>
+<p>左摇杆移动，右手滑动转头。<br>点菜单选项，或瞄准物品后点抓取。</p>
+<button id="start">开始　▶</button><output></output></div>
+</section>
+<section id="pad" hidden>
+<button id="help" aria-label="操作说明">?</button>
+<button data-key="10" id="view">观景<small>View</small></button>
+<div id="stick"><i></i></div>
+<div id="actions">
+<button data-step="-1">−</button><button data-step="1">+</button>
+<button data-key="8">胸前<small>Chest</small></button><button data-key="9">通话<small>Talk</small></button>
+<button data-key="6">松手<small>Release</small></button><button data-key="5" class="primary">抓取<small>Grab</small></button>
+</div>
+</section>
+<dialog><h2>操作说明</h2><p>拖动左侧摇杆移动，滑动画面转头。用 + 和 − 调整伸手距离。</p>
+<p>点胸前取卡或举起对讲机。佩戴工牌时按住胸前，再点松手。按住通话发送报告。</p>
+<form method="dialog"><button>返回</button></form></dialog>
+<div id="rotate">请横屏游玩　↻</div>
+</main>
+<script src="Build/Web.loader.js"></script>
+<script src="game.js"></script>
+</body></html>
